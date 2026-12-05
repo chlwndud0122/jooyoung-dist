@@ -79,6 +79,9 @@
                                      },
                                      {
                                          "modrinth":  "forge-config-api-port"
+                                     },
+                                     {
+                                         "modrinth":  "mutants-and-zombies"
                                      }
                                  ],
                         "resourcepacks":  [
