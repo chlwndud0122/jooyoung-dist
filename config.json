@@ -54,6 +54,21 @@
                                      },
                                      {
                                          "modrinth":  "entitytexturefeatures"
+                                     },
+                                     {
+                                         "modrinth":  "aioa"
+                                     },
+                                     {
+                                         "modrinth":  "contagion"
+                                     },
+                                     {
+                                         "modrinth":  "cloth-config"
+                                     },
+                                     {
+                                         "modrinth":  "tough-as-nails"
+                                     },
+                                     {
+                                         "modrinth":  "glitchcore"
                                      }
                                  ],
                         "resourcepacks":  [
