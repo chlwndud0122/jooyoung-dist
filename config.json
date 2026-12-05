@@ -82,6 +82,12 @@
                                      },
                                      {
                                          "modrinth":  "mutants-and-zombies"
+                                     },
+                                     {
+                                         "modrinth":  "zombified-player"
+                                     },
+                                     {
+                                         "modrinth":  "undead-nights"
                                      }
                                  ],
                         "resourcepacks":  [
