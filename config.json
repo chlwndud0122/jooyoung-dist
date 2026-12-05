@@ -69,6 +69,15 @@
                                      },
                                      {
                                          "modrinth":  "glitchcore"
+                                     },
+                                     {
+                                         "modrinth":  "tacz-refabricated-unofficial-port"
+                                     },
+                                     {
+                                         "modrinth":  "player-animation-library"
+                                     },
+                                     {
+                                         "modrinth":  "forge-config-api-port"
                                      }
                                  ],
                         "resourcepacks":  [
