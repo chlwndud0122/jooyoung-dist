@@ -21,6 +21,12 @@
                         "host":  "161.33.209.62",
                         "port":  25567,
                         "shaders":  false,
+                        "minimap":  {
+                                        "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-minimap-1/zombie-minimap-day.zip",
+                                        "sha1":  "e49be052956dbe535fafac881170a191434f6fdc",
+                                        "size":  180874098,
+                                        "worldId":  "89617496-ba0b-4538-899f-38988c38f70e"
+                                    },
                         "mods":  [
                                      {
                                          "modrinth":  "fabric-api"
@@ -93,6 +99,11 @@
                                               },
                                               {
                                                   "modrinth":  "fa-player-extension"
+                                              },
+                                              {
+                                                  "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-minimap-1/zombie-ko-pack.zip",
+                                                  "file":  "zombie-ko-pack.zip",
+                                                  "sha1":  "e41b147d12f7ad1e7733e149fbbbadc159825bf2"
                                               }
                                           ]
                     },
@@ -242,8 +253,8 @@
                  }
              ],
     "launcher":  {
-                     "version":  "0.2.15",
-                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.15/jooyoung-launcher-setup-0.2.15.exe"
+                     "version":  "0.2.16",
+                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.16/jooyoung-launcher-setup-0.2.16.exe"
                  },
     "shaderpacks":  [
                         {
