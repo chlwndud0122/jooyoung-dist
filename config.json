@@ -114,7 +114,7 @@
                                      },
                                      {
                                          "modrinth":  "iris",
-                     "version":  "1.12.3+26.3-fabric"
+                                         "version":  "1.12.3+26.3-fabric"
                                      },
                                      {
                                          "modrinth":  "lithium"
@@ -196,9 +196,9 @@
                      "modrinth":  "cultural-delights"
                  },
                  {
-                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.2.3-20261206-0451/jooyoungrpg.jar",
+                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.2.3-20261206-1634/jooyoungrpg.jar",
                      "file":  "jooyoungrpg.jar",
-                     "sha1":  "0201e09715380797eba9420aa48d01afe7974d1f"
+                     "sha1":  "ee8729ab66119696f11d0ea853367edac7bd00bd"
                  }
              ],
     "resourcepacks":  [
@@ -212,21 +212,21 @@
     "news":  [
                  {
                      "tag":  "update",
-                     "title":  "하드코어 서버 오픈",
-                     "body":  "누구 한 명이라도 죽으면 월드를 통째로 새로 만들어요. 최적화·모션 모드만 쓰는 바닐라 서버예요. 런처 0.2.1부터 모드가 자동으로 바뀌어요.",
-                     "date":  "2026-11-24"
+                     "title":  "하드코어 새 방식",
+                     "body":  "누가 죽으면 모두 로비로 돌아가고, 바로 다음 지구가 열려요. 지구에 들어갈 때 인벤토리와 발전과제를 비워요.",
+                     "date":  "12.06"
                  },
                  {
                      "tag":  "update",
-                     "title":  "런처 0.2.0",
-                     "body":  "새 화면, 서버 고르기, 몹·캐릭터 움직임(Fresh Animations) 자동 적용",
-                     "date":  "11.23"
+                     "title":  "좀비 서버 시험 중",
+                     "body":  "30km 맵과 좀비 모드를 시험하고 있어요. 좀비 서버는 셰이더 없이 켜져요.",
+                     "date":  "12.06"
                  },
                  {
                      "tag":  "update",
-                     "title":  "0.2.1 새 HUD",
-                     "body":  "왼쪽 위 정보 띠, 새 동전 아이콘, Pretendard 글꼴",
-                     "date":  "11.23"
+                     "title":  "셰이더 업데이트",
+                     "body":  "Iris 1.12.3 + Sodium 0.9.3으로 올렸어요. 본섭과 하드코어에서 셰이더를 쓸 수 있어요.",
+                     "date":  "12.06"
                  },
                  {
                      "tag":  "notice",
@@ -242,8 +242,8 @@
                  }
              ],
     "launcher":  {
-                     "version":  "0.2.14",
-                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.14/jooyoung-launcher-setup-0.2.14.exe"
+                     "version":  "0.2.15",
+                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.15/jooyoung-launcher-setup-0.2.15.exe"
                  },
     "shaderpacks":  [
                         {
