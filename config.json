@@ -27,10 +27,7 @@
                                      },
                                      {
                                          "modrinth":  "sodium",
-                                         "version":  "mc26.3-0.9.2-fabric"
-                                     },
-                                     {
-                                         "modrinth":  "iris"
+                                         "version":  "mc26.3-0.9.3-fabric"
                                      },
                                      {
                                          "modrinth":  "lithium"
@@ -113,10 +110,11 @@
                                      },
                                      {
                                          "modrinth":  "sodium",
-                                         "version":  "mc26.3-0.9.2-fabric"
+                                         "version":  "mc26.3-0.9.3-fabric"
                                      },
                                      {
-                                         "modrinth":  "iris"
+                                         "modrinth":  "iris",
+                     "version":  "1.12.3+26.3-fabric"
                                      },
                                      {
                                          "modrinth":  "lithium"
@@ -161,10 +159,11 @@
                  },
                  {
                      "modrinth":  "sodium",
-                     "version":  "mc26.3-0.9.2-fabric"
+                     "version":  "mc26.3-0.9.3-fabric"
                  },
                  {
-                     "modrinth":  "iris"
+                     "modrinth":  "iris",
+                     "version":  "1.12.3+26.3-fabric"
                  },
                  {
                      "modrinth":  "lithium"
