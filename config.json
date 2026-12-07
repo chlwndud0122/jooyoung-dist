@@ -251,6 +251,10 @@
                      "modrinth":  "player-animation-library"
                  },
                  {
+                     "modrinth":  "mobends",
+                     "version":  "2.0.0-alpha.4+26.3-fabric"
+                 },
+                 {
                      "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.2.3-20261208-0354/jooyoungrpg.jar",
                      "file":  "jooyoungrpg.jar",
                      "sha1":  "76293e411d5c6364a6c353f9f7434f0f941b693b"
@@ -259,9 +263,6 @@
     "resourcepacks":  [
                           {
                               "modrinth":  "fresh-animations"
-                          },
-                          {
-                              "modrinth":  "fa-player-extension"
                           }
                       ],
     "news":  [
