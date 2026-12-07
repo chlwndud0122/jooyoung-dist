@@ -123,9 +123,9 @@
                                          "modrinth":  "fabric-language-kotlin"
                                      },
                                      {
-                                         "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-mod-3/jooyoungzombie.jar",
+                                         "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-mod-4/jooyoungzombie.jar",
                                          "file":  "jooyoungzombie.jar",
-                                         "sha1":  "d1e30fe40a1f021bf0669f239df4de43508a9a7d"
+                                         "sha1":  "88da1320f88ef439b0aa1cf99cefc963793bda30"
                                      }
                                  ],
                         "resourcepacks":  [
