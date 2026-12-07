@@ -93,9 +93,42 @@
                                          "modrinth":  "undead-nights"
                                      },
                                      {
-                                         "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-mod-2/jooyoungzombie.jar",
+                                         "modrinth":  "simple-voice-chat"
+                                     },
+                                     {
+                                         "modrinth":  "pisancars"
+                                     },
+                                     {
+                                         "modrinth":  "travelersbackpack"
+                                     },
+                                     {
+                                         "modrinth":  "serene-seasons"
+                                     },
+                                     {
+                                         "modrinth":  "appleskin"
+                                     },
+                                     {
+                                         "modrinth":  "jei"
+                                     },
+                                     {
+                                         "modrinth":  "mezzconfig"
+                                     },
+                                     {
+                                         "modrinth":  "jade"
+                                     },
+                                     {
+                                         "modrinth":  "inventory-profiles-next"
+                                     },
+                                     {
+                                         "modrinth":  "libipn"
+                                     },
+                                     {
+                                         "modrinth":  "fabric-language-kotlin"
+                                     },
+                                     {
+                                         "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-mod-3/jooyoungzombie.jar",
                                          "file":  "jooyoungzombie.jar",
-                                         "sha1":  "2f971595b25b27207fdc27247a851c28298d15b2"
+                                         "sha1":  "d1e30fe40a1f021bf0669f239df4de43508a9a7d"
                                      }
                                  ],
                         "resourcepacks":  [
