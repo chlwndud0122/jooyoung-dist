@@ -242,9 +242,18 @@
                      "modrinth":  "cultural-delights"
                  },
                  {
-                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.2.3-20261208-0337/jooyoungrpg.jar",
+                     "modrinth":  "better-combat"
+                 },
+                 {
+                     "modrinth":  "cloth-config"
+                 },
+                 {
+                     "modrinth":  "player-animation-library"
+                 },
+                 {
+                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.2.3-20261208-0354/jooyoungrpg.jar",
                      "file":  "jooyoungrpg.jar",
-                     "sha1":  "afe7b557aa48e7e59dfe15b1a23e4c7134a71d44"
+                     "sha1":  "76293e411d5c6364a6c353f9f7434f0f941b693b"
                  }
              ],
     "resourcepacks":  [
