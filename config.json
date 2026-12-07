@@ -91,6 +91,11 @@
                                      },
                                      {
                                          "modrinth":  "undead-nights"
+                                     },
+                                     {
+                                         "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-hud-1/jooyoungzombie.jar",
+                                         "file":  "jooyoungzombie.jar",
+                                         "sha1":  "c045726fd70ae8760dc08bbf3a7caf0327bcddbc"
                                      }
                                  ],
                         "resourcepacks":  [
