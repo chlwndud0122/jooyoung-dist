@@ -110,9 +110,9 @@
                     "modrinth": "entitytexturefeatures"
                 },
                 {
-                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/client-0.1.0/jooyoungclient.jar",
+                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/client-0.1.1/jooyoungclient.jar",
                     "file": "jooyoungclient.jar",
-                    "sha1": "94861f04d49949b776dc10cef60543ca0939c43f"
+                    "sha1": "9a818d9a76fe087d32b14e9de9f87b9566f7b430"
                 }
             ],
             "shaderpacks": [
