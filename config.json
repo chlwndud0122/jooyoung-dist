@@ -1,303 +1,168 @@
 {
-    "server":  {
-                   "name":  "주영서버",
-                   "host":  "161.33.209.62",
-                   "port":  25565
-               },
-    "servers":  [
-                    {
-                        "id":  "main",
-                        "name":  "본섭",
-                        "desc":  "RPG 메인 서버",
-                        "tagline":  "농사 · 광질 · 강화 · 보스",
-                        "host":  "161.33.209.62",
-                        "port":  25565
-                    },
-                    {
-                        "id":  "zombie",
-                        "name":  "좀비",
-                        "desc":  "좀비 서버 (시험 중)",
-                        "tagline":  "좀비 서버 · 시험 중 (맵 확인용)",
-                        "host":  "161.33.209.62",
-                        "port":  25567,
-                        "shaders":  false,
-                        "minimap":  {
-                                        "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-minimap-1/zombie-minimap-day.zip",
-                                        "sha1":  "e49be052956dbe535fafac881170a191434f6fdc",
-                                        "size":  180874098,
-                                        "worldId":  "89617496-ba0b-4538-899f-38988c38f70e"
-                                    },
-                        "mods":  [
-                                     {
-                                         "modrinth":  "fabric-api"
-                                     },
-                                     {
-                                         "modrinth":  "sodium",
-                                         "version":  "mc26.3-0.9.3-fabric"
-                                     },
-                                     {
-                                         "modrinth":  "lithium"
-                                     },
-                                     {
-                                         "modrinth":  "ferrite-core"
-                                     },
-                                     {
-                                         "modrinth":  "entityculling"
-                                     },
-                                     {
-                                         "modrinth":  "immediatelyfast"
-                                     },
-                                     {
-                                         "modrinth":  "dynamic-fps"
-                                     },
-                                     {
-                                         "modrinth":  "journeymap"
-                                     },
-                                     {
-                                         "modrinth":  "entity-model-features"
-                                     },
-                                     {
-                                         "modrinth":  "entitytexturefeatures"
-                                     },
-                                     {
-                                         "modrinth":  "aioa"
-                                     },
-                                     {
-                                         "modrinth":  "contagion"
-                                     },
-                                     {
-                                         "modrinth":  "cloth-config"
-                                     },
-                                     {
-                                         "modrinth":  "tough-as-nails"
-                                     },
-                                     {
-                                         "modrinth":  "glitchcore"
-                                     },
-                                     {
-                                         "modrinth":  "tacz-refabricated-unofficial-port"
-                                     },
-                                     {
-                                         "modrinth":  "player-animation-library"
-                                     },
-                                     {
-                                         "modrinth":  "forge-config-api-port"
-                                     },
-                                     {
-                                         "modrinth":  "mutants-and-zombies"
-                                     },
-                                     {
-                                         "modrinth":  "zombified-player"
-                                     },
-                                     {
-                                         "modrinth":  "undead-nights"
-                                     },
-                                     {
-                                         "modrinth":  "pisancars"
-                                     },
-                                     {
-                                         "modrinth":  "travelersbackpack"
-                                     },
-                                     {
-                                         "modrinth":  "serene-seasons"
-                                     },
-                                     {
-                                         "modrinth":  "appleskin"
-                                     },
-                                     {
-                                         "modrinth":  "jei"
-                                     },
-                                     {
-                                         "modrinth":  "mezzconfig"
-                                     },
-                                     {
-                                         "modrinth":  "jade"
-                                     },
-                                     {
-                                         "modrinth":  "inventory-profiles-next"
-                                     },
-                                     {
-                                         "modrinth":  "libipn"
-                                     },
-                                     {
-                                         "modrinth":  "fabric-language-kotlin"
-                                     },
-                                     {
-                                         "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-mod-5/jooyoungzombie.jar",
-                                         "file":  "jooyoungzombie.jar",
-                                         "sha1":  "78dcba08966f82d8d319918f37a88d39590b00a2"
-                                     }
-                                 ],
-                        "resourcepacks":  [
-                                              {
-                                                  "modrinth":  "fresh-animations"
-                                              },
-                                              {
-                                                  "modrinth":  "fa-player-extension"
-                                              },
-                                              {
-                                                  "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/zombie-minimap-1/zombie-ko-pack.zip",
-                                                  "file":  "zombie-ko-pack.zip",
-                                                  "sha1":  "e41b147d12f7ad1e7733e149fbbbadc159825bf2"
-                                              }
-                                          ]
-                    },
-                    {
-                        "id":  "hardcore",
-                        "name":  "하드코어",
-                        "desc":  "누가 죽으면 월드 초기화",
-                        "tagline":  "하드코어 · 누가 죽으면 월드 초기화",
-                        "host":  "161.33.209.62",
-                        "danger":  true,
-                        "port":  25566,
-                        "mods":  [
-                                     {
-                                         "modrinth":  "fabric-api"
-                                     },
-                                     {
-                                         "modrinth":  "sodium",
-                                         "version":  "mc26.3-0.9.3-fabric"
-                                     },
-                                     {
-                                         "modrinth":  "iris",
-                                         "version":  "1.12.3+26.3-fabric"
-                                     },
-                                     {
-                                         "modrinth":  "lithium"
-                                     },
-                                     {
-                                         "modrinth":  "ferrite-core"
-                                     },
-                                     {
-                                         "modrinth":  "entityculling"
-                                     },
-                                     {
-                                         "modrinth":  "immediatelyfast"
-                                     },
-                                     {
-                                         "modrinth":  "dynamic-fps"
-                                     },
-                                     {
-                                         "modrinth":  "entity-model-features"
-                                     },
-                                     {
-                                         "modrinth":  "entitytexturefeatures"
-                                     }
-                                 ],
-                        "resourcepacks":  [
-                                              {
-                                                  "modrinth":  "fresh-animations"
-                                              },
-                                              {
-                                                  "modrinth":  "fa-player-extension"
-                                              }
-                                          ]
-                    }
-                ],
-    "minecraft":  {
-                      "version":  "26.3",
-                      "loader":  "fabric",
-                      "loaderVersion":  ""
-                  },
-    "mods":  [
-                 {
-                     "modrinth":  "fabric-api"
-                 },
-                 {
-                     "modrinth":  "sodium",
-                     "version":  "mc26.3-0.9.3-fabric"
-                 },
-                 {
-                     "modrinth":  "iris",
-                     "version":  "1.12.3+26.3-fabric"
-                 },
-                 {
-                     "modrinth":  "lithium"
-                 },
-                 {
-                     "modrinth":  "ferrite-core"
-                 },
-                 {
-                     "modrinth":  "entityculling"
-                 },
-                 {
-                     "modrinth":  "immediatelyfast"
-                 },
-                 {
-                     "modrinth":  "dynamic-fps"
-                 },
-                 {
-                     "modrinth":  "journeymap"
-                 },
-                 {
-                     "modrinth":  "entity-model-features"
-                 },
-                 {
-                     "modrinth":  "entitytexturefeatures"
-                 },
-                 {
-                     "modrinth":  "farmers-delight-refabricated"
-                 },
-                 {
-                     "modrinth":  "cultural-delights"
-                 },
-                 {
-                     "modrinth":  "mobends",
-                     "version":  "2.0.0-alpha.4+26.3-fabric"
-                 },
-                 {
-                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.2.3-20261208-0354/jooyoungrpg.jar",
-                     "file":  "jooyoungrpg.jar",
-                     "sha1":  "76293e411d5c6364a6c353f9f7434f0f941b693b"
-                 }
-             ],
-    "resourcepacks":  [
-                          {
-                              "modrinth":  "fresh-animations"
-                          }
-                      ],
-    "news":  [
-                 {
-                     "tag":  "update",
-                     "title":  "하드코어 새 방식",
-                     "body":  "누가 죽으면 모두 로비로 돌아가고, 바로 다음 지구가 열려요. 지구에 들어갈 때 인벤토리와 발전과제를 비워요.",
-                     "date":  "12.06"
-                 },
-                 {
-                     "tag":  "update",
-                     "title":  "좀비 서버 시험 중",
-                     "body":  "30km 맵과 좀비 모드를 시험하고 있어요. 좀비 서버는 셰이더 없이 켜져요.",
-                     "date":  "12.06"
-                 },
-                 {
-                     "tag":  "update",
-                     "title":  "셰이더 업데이트",
-                     "body":  "Iris 1.12.3 + Sodium 0.9.3으로 올렸어요. 본섭과 하드코어에서 셰이더를 쓸 수 있어요.",
-                     "date":  "12.06"
-                 },
-                 {
-                     "tag":  "notice",
-                     "title":  "골드 시스템 오픈",
-                     "body":  "몹을 잡으면 동화·은화·금화. 우클릭으로 입금",
-                     "date":  "11.22"
-                 },
-                 {
-                     "tag":  "soon",
-                     "title":  "중앙 도시와 상점",
-                     "body":  "작물·광물 팔기, 꾸미기 블록 사기",
-                     "date":  "예정"
-                 }
-             ],
-    "launcher":  {
-                     "version":  "0.2.18",
-                     "url":  "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.18/jooyoung-launcher-setup-0.2.18.exe"
-                 },
-    "shaderpacks":  [
-                        {
-                            "modrinth":  "complementary-reimagined"
-                        },
-                        {
-                            "modrinth":  "complementary-unbound"
-                        }
-                    ]
+    "server": {
+        "name": "주영서버",
+        "host": "161.33.209.62",
+        "port": 25565
+    },
+    "servers": [
+        {
+            "id": "main",
+            "name": "본섭",
+            "desc": "RPG 메인 서버",
+            "tagline": "농사 · 광질 · 강화 · 보스",
+            "host": "161.33.209.62",
+            "port": 25565
+        },
+        {
+            "id": "hardcore",
+            "name": "하드코어",
+            "desc": "누가 죽으면 월드 초기화",
+            "tagline": "하드코어 · 누가 죽으면 월드 초기화",
+            "host": "161.33.209.62",
+            "danger": true,
+            "port": 25566,
+            "mods": [
+                {
+                    "modrinth": "fabric-api"
+                },
+                {
+                    "modrinth": "sodium",
+                    "version": "mc26.3-0.9.3-fabric"
+                },
+                {
+                    "modrinth": "iris",
+                    "version": "1.12.3+26.3-fabric"
+                },
+                {
+                    "modrinth": "lithium"
+                },
+                {
+                    "modrinth": "ferrite-core"
+                },
+                {
+                    "modrinth": "entityculling"
+                },
+                {
+                    "modrinth": "immediatelyfast"
+                },
+                {
+                    "modrinth": "dynamic-fps"
+                },
+                {
+                    "modrinth": "entity-model-features"
+                },
+                {
+                    "modrinth": "entitytexturefeatures"
+                }
+            ],
+            "resourcepacks": [
+                {
+                    "modrinth": "fresh-animations"
+                },
+                {
+                    "modrinth": "fa-player-extension"
+                }
+            ]
+        }
+    ],
+    "minecraft": {
+        "version": "26.3",
+        "loader": "fabric",
+        "loaderVersion": ""
+    },
+    "mods": [
+        {
+            "modrinth": "fabric-api"
+        },
+        {
+            "modrinth": "sodium",
+            "version": "mc26.3-0.9.3-fabric"
+        },
+        {
+            "modrinth": "iris",
+            "version": "1.12.3+26.3-fabric"
+        },
+        {
+            "modrinth": "lithium"
+        },
+        {
+            "modrinth": "ferrite-core"
+        },
+        {
+            "modrinth": "entityculling"
+        },
+        {
+            "modrinth": "immediatelyfast"
+        },
+        {
+            "modrinth": "dynamic-fps"
+        },
+        {
+            "modrinth": "journeymap"
+        },
+        {
+            "modrinth": "entity-model-features"
+        },
+        {
+            "modrinth": "entitytexturefeatures"
+        },
+        {
+            "modrinth": "farmers-delight-refabricated"
+        },
+        {
+            "modrinth": "cultural-delights"
+        },
+        {
+            "modrinth": "mobends",
+            "version": "2.0.0-alpha.4+26.3-fabric"
+        },
+        {
+            "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.2.3-20261208-0354/jooyoungrpg.jar",
+            "file": "jooyoungrpg.jar",
+            "sha1": "76293e411d5c6364a6c353f9f7434f0f941b693b"
+        }
+    ],
+    "resourcepacks": [
+        {
+            "modrinth": "fresh-animations"
+        }
+    ],
+    "news": [
+        {
+            "tag": "update",
+            "title": "하드코어 새 방식",
+            "body": "누가 죽으면 모두 로비로 돌아가고, 바로 다음 지구가 열려요. 지구에 들어갈 때 인벤토리와 발전과제를 비워요.",
+            "date": "12.06"
+        },
+        {
+            "tag": "update",
+            "title": "셰이더 업데이트",
+            "body": "Iris 1.12.3 + Sodium 0.9.3으로 올렸어요. 본섭과 하드코어에서 셰이더를 쓸 수 있어요.",
+            "date": "12.06"
+        },
+        {
+            "tag": "notice",
+            "title": "골드 시스템 오픈",
+            "body": "몹을 잡으면 동화·은화·금화. 우클릭으로 입금",
+            "date": "11.22"
+        },
+        {
+            "tag": "soon",
+            "title": "중앙 도시와 상점",
+            "body": "작물·광물 팔기, 꾸미기 블록 사기",
+            "date": "예정"
+        }
+    ],
+    "launcher": {
+        "version": "0.2.18",
+        "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.18/jooyoung-launcher-setup-0.2.18.exe"
+    },
+    "shaderpacks": [
+        {
+            "modrinth": "complementary-reimagined"
+        },
+        {
+            "modrinth": "complementary-unbound"
+        }
+    ]
 }
