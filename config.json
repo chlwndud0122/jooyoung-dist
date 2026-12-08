@@ -86,6 +86,12 @@
                     "modrinth": "iris"
                 },
                 {
+                    "modrinth": "lithium"
+                },
+                {
+                    "modrinth": "ferrite-core"
+                },
+                {
                     "modrinth": "entityculling"
                 },
                 {
@@ -107,6 +113,14 @@
                     "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/client-0.1.0/jooyoungclient.jar",
                     "file": "jooyoungclient.jar",
                     "sha1": "94861f04d49949b776dc10cef60543ca0939c43f"
+                }
+            ],
+            "shaderpacks": [
+                {
+                    "modrinth": "complementary-reimagined"
+                },
+                {
+                    "modrinth": "complementary-unbound"
                 }
             ]
         }
@@ -199,7 +213,7 @@
         }
     ],
     "launcher": {
-        "version": "0.2.19",
-        "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.19/jooyoung-launcher-setup-0.2.19.exe"
+        "version": "0.2.20",
+        "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.20/jooyoung-launcher-setup-0.2.20.exe"
     }
 }
