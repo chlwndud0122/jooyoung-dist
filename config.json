@@ -110,6 +110,12 @@
                     "modrinth": "entitytexturefeatures"
                 },
                 {
+                    "modrinth": "badoptimizations"
+                },
+                {
+                    "modrinth": "scalablelux"
+                },
+                {
                     "modrinth": "farmers-delight-refabricated",
                     "version": "26.2-3.6.30"
                 },
