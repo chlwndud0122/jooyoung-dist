@@ -124,9 +124,9 @@
                     "version": "0.19.8.5-26.2-refabricated"
                 },
                 {
-                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.3.28/jooyoungrpg.jar",
+                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.3.29/jooyoungrpg.jar",
                     "file": "jooyoungrpg.jar",
-                    "sha1": "cc4a674ef0ed8679e2e3c054dfbb093187c41be3"
+                    "sha1": "7372d9f64a7ccdb51d206446c5ee19498589c54f"
                 }
             ],
             "shaderpacks": [
