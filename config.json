@@ -136,14 +136,6 @@
                 {
                     "modrinth": "croptopia-delight",
                     "version": "2.0.0"
-                },
-                {
-                    "modrinth": "geckolib",
-                    "version": "5.5.8"
-                },
-                {
-                    "modrinth": "international-food",
-                    "version": "Fabric-26.2-0.2.2"
                 }
             ],
             "shaderpacks": [
