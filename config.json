@@ -126,9 +126,9 @@
                     "modrinth": "fa-player-extension"
                 },
                 {
-                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/pack-hospital-20261222-3/hospital-ward.zip",
+                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/pack-hospital-20261222-4/hospital-ward.zip",
                     "file": "hospital-ward.zip",
-                    "sha1": "d6d08b17822a79da6c61ea530ec861f173bb5c2d"
+                    "sha1": "cb5ec1b4b1a6dea4dcc3a1395cf13d24218a07de"
                 }
             ],
             "shaderpacks": [
