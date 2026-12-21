@@ -138,7 +138,28 @@
                 {
                     "modrinth": "complementary-unbound"
                 }
-            ]
+            ],
+            "shaderOptions": {
+                "SHADOW_QUALITY": "0",
+                "shadowDistance": "96.0",
+                "WATER_REFLECT_QUALITY": "2",
+                "BLOCK_REFLECT_QUALITY": "1",
+                "LIGHTSHAFT_QUALI_DEFINE": "0",
+                "SSAO_QUALI_DEFINE": "2",
+                "FXAA_DEFINE": "-1",
+                "DETAIL_QUALITY": "2",
+                "CLOUD_QUALITY": "2",
+                "ANISOTROPIC_FILTER": "0",
+                "COLORED_LIGHTING": "0",
+                "WORLD_SPACE_REFLECTIONS": "-1",
+                "ENTITY_SHADOW": "-1",
+                "RAIN_PUDDLES": "0",
+                "RP_MODE": "3",
+                "XLIGHT_R": "0.40",
+                "XLIGHT_G": "0.75",
+                "XLIGHT_B": "1.10",
+                "XLIGHT_I": "1.50"
+            }
         }
     ],
     "minecraft": {
@@ -229,7 +250,7 @@
         }
     ],
     "launcher": {
-        "version": "0.2.21",
-        "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.21/jooyoung-launcher-setup-0.2.21.exe"
+        "version": "0.2.22",
+        "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/v0.2.22/jooyoung-launcher-setup-0.2.22.exe"
     }
 }
