@@ -113,9 +113,9 @@
                     "modrinth": "scalablelux"
                 },
                 {
-                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.5.9-20261222-1/jooyoungrpg.jar",
+                    "url": "https://github.com/chlwndud0122/jooyoung-dist/releases/download/rpg-0.6.0-20261223-1/jooyoungrpg.jar",
                     "file": "jooyoungrpg.jar",
-                    "sha1": "059bf430ccf57d851f6880cc8e38063832eb9987"
+                    "sha1": "56dfd4a3c4b124adee34d058b5b82c6d43fd973a"
                 }
             ],
             "resourcepacks": [
